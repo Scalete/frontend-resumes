@@ -1,0 +1,9 @@
+export const PERSPECTIVE_STRENGTH = 0.2;
+
+export const SYSTEM_WIDTH = 1280;
+export const MAX_ORBIT_RADIUS = 590;
+export const SYSTEM_VERTICAL_PADDING = 110;
+
+export const MOBILE_ORBIT_FLATTENING = 0.75;
+export const TABLET_ORBIT_FLATTENING = 0.6;
+export const DESKTOP_ORBIT_FLATTENING = 0.45;

@@ -1,0 +1,16 @@
+{
+  "name": "@planetary/store",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "dependencies": {
+    "@planetary/api": "*"
+  },
+  "devDependencies": {
+    "@planetary/config": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

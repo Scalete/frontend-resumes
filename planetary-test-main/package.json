@@ -1,0 +1,22 @@
+{
+  "name": "planetary-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "prettier": "@planetary/config/prettier.json",
+  "devDependencies": {
+    "@planetary/config": "*",
+    "prettier": "^3.5.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:mobile": "npm run start --workspace=apps/mobile",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  }
+}
+

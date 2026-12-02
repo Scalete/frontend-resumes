@@ -1,0 +1,33 @@
+{
+  "name": "@planetary/mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@planetary/api": "*",
+    "@planetary/store": "*",
+    "@reduxjs/toolkit": "^2.15.0",
+    "expo": "~58.1.0",
+    "expo-status-bar": "~58.0.5",
+    "nativewind": "^4.2.7",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4",
+    "react-redux": "^9.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~6.0.3",
+    "@planetary/config": "*"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
